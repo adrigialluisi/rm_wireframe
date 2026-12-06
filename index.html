@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhinoplasty Minds — Wireframes do portal</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1a1a1a;background:#fff}
+a{color:#1a1a1a;text-decoration:none}a:hover{color:#2f6b4f}
+.ph{background:#eeeeeb;border:1px dashed #b9b9b3;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#5c5c57;font-size:13px;text-align:center;padding:8px;box-sizing:border-box}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:8px;font-weight:600;font-size:15px;box-sizing:border-box}
+.pri{background:#2f6b4f;color:#fff}.pri:hover{color:#fff;background:#24543e}
+.sec{border:1px solid #1a1a1a;color:#1a1a1a}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5c5c57}
+details{border-bottom:1px solid #dcdcd7;padding:16px 0}summary{font-weight:600;cursor:pointer}
+select{min-height:44px;border:1px solid #b9b9b3;border-radius:8px;padding:0 12px;font:inherit;background:#fff}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+.fld input,.fld select{min-height:44px;border:1px solid #b9b9b3;border-radius:8px;padding:0 12px;font:inherit;font-weight:400;background:#fff}
+.wf-bar{background:#fbefd9;color:#6b4a12;font-size:13px;text-align:center;padding:8px 16px}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<div class="wf-bar">Wireframe para validação · o que está entre [colchetes] ainda será definido</div>
+<div class="page" id="page-home" hidden>
+<div>
+  <header style="border-bottom: 1px solid #dcdcd7">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding-top: 16px; padding-bottom: 16px">
+      <a href="#/home" style="font-weight: 700; letter-spacing: .06em; font-size: 15px">RHINOPLASTY MINDS</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; flex: 1 1 auto">
+        <a href="#/curso">Curso</a><a href="#/agenda">Agenda</a><a href="#/parceiros">Parceiros</a><a href="#sobre">Sobre</a>
+      </nav>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap">
+        <a class="btn sec" href="https://hotmart.com" target="_blank" rel="noopener">Já sou aluno</a>
+        <a class="btn pri" href="#/curso">Assinar o curso</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding-top: 64px; padding-bottom: 64px">
+    <div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 20px">
+      <span class="eyebrow">Educação em rinoplastia</span>
+      <h1 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 700">As principais técnicas de rinoplastia, ensinadas por quem opera.</h1>
+      <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #45453f">Curso com cirurgiões de referência, comunidade para discutir casos e a agenda dos congressos da especialidade.</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap">
+        <a class="btn pri" href="#/curso">Conhecer o curso</a>
+        <a class="btn sec" href="#webinars">Próximo webinar</a>
+      </div>
+    </div>
+    <div class="ph" style="flex: 1 1 440px; height: 340px">Vídeo curto de aula ou cirurgia (sem imagem de paciente)</div>
+  </section>
+
+  <section style="background: #f6f6f3">
+    <div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; padding-top: 32px; padding-bottom: 32px">
+      <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 20px; line-height: 1.2; font-weight: 700; white-space: nowrap">+48 horas de aula</div><div style="color: #45453f; line-height: 1.4">em mais de 4 anos de<br>webinars mensais ao vivo</div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 20px; line-height: 1.2; font-weight: 700; white-space: nowrap">Aulas com especialistas</div><div style="color: #45453f; line-height: 1.4">cirurgiões que operam<br>e ensinam o que fazem</div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 20px; line-height: 1.2; font-weight: 700; white-space: nowrap">Especialista por tema</div><div style="color: #45453f; line-height: 1.4">cada técnica ensinada<br>por quem é referência nela</div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 20px; line-height: 1.2; font-weight: 700; white-space: nowrap">Troca entre colegas</div><div style="color: #45453f; line-height: 1.4">comunidade para discutir<br>casos reais</div></div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px">
+    <a href="#/cuenca" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; border: 2px solid #2f6b4f; border-radius: 12px; padding: 32px; background: #eef4f0">
+      <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px">
+        <span class="eyebrow" style="color: #2f6b4f">Programa Rhinoplasty Minds</span>
+        <h2 style="margin: 0; font-size: 30px">RM Tour · Cuenca, Equador</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #45453f">Turma de 10 a 15 cirurgiões no curso do professor equatoriano. Abril ou maio de 2027 · [datas a confirmar]</p>
+      </div>
+      <span class="btn pri">Quero participar</span>
+    </a>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 12px">
+      <h2 style="margin: 0; font-size: 28px">Próximos congressos</h2>
+      <a href="#/agenda" style="font-weight: 600; color: #2f6b4f">Ver agenda completa →</a>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+      
+        <a href="#/agenda" style="border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px">
+          <span class="eyebrow">Congresso</span>
+          <strong style="font-size: 18px">[Nome do congresso]</strong>
+          <span style="color: #45453f">[Datas] · [Cidade, país]</span>
+          <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 4px 8px; align-self: flex-start">Envio de trabalhos: faltam [N] dias</span>
+        </a>
+      
+        <a href="#/agenda" style="border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px">
+          <span class="eyebrow">Hands-on</span>
+          <strong style="font-size: 18px">[Nome do congresso]</strong>
+          <span style="color: #45453f">[Datas] · [Cidade, país]</span>
+          <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 4px 8px; align-self: flex-start">Envio de trabalhos: faltam [N] dias</span>
+        </a>
+      
+        <a href="#/agenda" style="border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px">
+          <span class="eyebrow">Cadaver lab</span>
+          <strong style="font-size: 18px">[Nome do congresso]</strong>
+          <span style="color: #45453f">[Datas] · [Cidade, país]</span>
+          <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 4px 8px; align-self: flex-start">Envio de trabalhos: faltam [N] dias</span>
+        </a>
+      
+    </div>
+  </section>
+
+  <section id="webinars" class="wrap" style="padding-top: 64px">
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; background: #1a1a1a; color: #fff; border-radius: 12px; padding: 32px">
+      <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 8px">
+        <span class="eyebrow" style="color: #c9c9c2">Webinar mensal · gratuito</span>
+        <h2 style="margin: 0; font-size: 26px">[Tema do próximo webinar]</h2>
+        <span style="color: #d9d9d3">[Data] · [horário] · com [professor]</span>
+      </div>
+      <form style="display: flex; gap: 8px; flex-wrap: wrap; flex: 1 1 360px">
+        <label for="wemail" style="position: absolute; left: -9999px">E-mail</label>
+        <input id="wemail" type="email" placeholder="Seu e-mail" style="flex: 1 1 200px; min-height: 44px; border-radius: 8px; border: 0; padding: 0 14px; font: inherit">
+        <button type="button" class="btn pri" style="border: 0; cursor: pointer">Quero me inscrever</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; display: flex; flex-direction: column; gap: 24px">
+    <h2 style="margin: 0; font-size: 28px">Corpo docente</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px">
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Especialidade · cidade]</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Especialidade · cidade]</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Especialidade · cidade]</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Especialidade · cidade]</span>
+        </div>
+      
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 12px">
+      <h2 style="margin: 0; font-size: 28px">Parceiros em destaque</h2>
+      <a href="#/parceiros" style="font-weight: 600; color: #2f6b4f">Ver todos os parceiros →</a>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px">
+      
+        <a href="#/parceiros" class="ph" style="height: 88px">Logo do parceiro</a>
+      
+        <a href="#/parceiros" class="ph" style="height: 88px">Logo do parceiro</a>
+      
+        <a href="#/parceiros" class="ph" style="height: 88px">Logo do parceiro</a>
+      
+        <a href="#/parceiros" class="ph" style="height: 88px">Logo do parceiro</a>
+      
+        <a href="#/parceiros" class="ph" style="height: 88px">Logo do parceiro</a>
+      
+        <a href="#/parceiros" class="ph" style="height: 88px">Logo do parceiro</a>
+      
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; padding-bottom: 64px">
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; border: 1px solid #dcdcd7; border-radius: 12px; padding: 32px">
+      <div style="flex: 1 1 420px">
+        <h2 style="margin: 0 0 8px; font-size: 24px">Receba a agenda e os próximos webinars</h2>
+        <span style="color: #45453f">Um e-mail por mês, só para médicos.</span>
+      </div>
+      <form style="display: flex; gap: 8px; flex-wrap: wrap; flex: 1 1 360px">
+        <label for="nemail" style="position: absolute; left: -9999px">E-mail</label>
+        <input id="nemail" type="email" placeholder="Seu e-mail" style="flex: 1 1 200px; min-height: 44px; border-radius: 8px; border: 1px solid #b9b9b3; padding: 0 14px; font: inherit">
+        <button type="button" class="btn pri" style="border: 0; cursor: pointer">Assinar a newsletter</button>
+      </form>
+    </div>
+  </section>
+
+  <footer id="sobre" style="background: #1a1a1a; color: #d9d9d3">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding-top: 40px; padding-bottom: 40px; font-size: 14px">
+      <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px">
+        <strong style="color: #fff; letter-spacing: .06em">RHINOPLASTY MINDS</strong>
+        <span>Sobre · missão · corpo docente · contato</span>
+      </div>
+      <span>@rhinoplastyminds</span>
+      <span>Conteúdo destinado a médicos</span>
+    </div>
+  </footer>
+</div>
+</div>
+<div class="page" id="page-curso" hidden>
+<div>
+  <header style="border-bottom: 1px solid #dcdcd7">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding-top: 16px; padding-bottom: 16px">
+      <a href="#/home" style="font-weight: 700; letter-spacing: .06em; font-size: 15px">RHINOPLASTY MINDS</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; flex: 1 1 auto">
+        <a href="#/curso" style="font-weight: 600; color: #2f6b4f">Curso</a><a href="#/agenda">Agenda</a><a href="#/parceiros">Parceiros</a><a href="#/home">Sobre</a>
+      </nav>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap">
+        <a class="btn sec" href="https://hotmart.com" target="_blank" rel="noopener">Já sou aluno</a>
+        <a class="btn pri" href="#preco">Assinar o curso</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding-top: 64px; padding-bottom: 48px">
+    <div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 20px">
+      <span class="eyebrow">Curso anual · online</span>
+      <h1 style="margin: 0; font-size: 42px; line-height: 1.1">[Nome do curso]: as técnicas de rinoplastia que os professores usam no centro cirúrgico.</h1>
+      <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #45453f">Aulas gravadas, aulas novas ao longo do ano e uma comunidade para discutir casos.</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap">
+        <a class="btn pri" href="#preco">Assinar por [R$ / ano]</a>
+        <a class="btn sec" href="#modulos">Ver os módulos</a>
+      </div>
+    </div>
+    <div class="ph" style="flex: 1 1 440px; height: 320px">Vídeo de apresentação do curso (trecho de aula)</div>
+  </section>
+
+  <section id="modulos" class="wrap" style="padding-top: 64px; display: flex; flex-direction: column; gap: 24px">
+    <h2 style="margin: 0; font-size: 28px">Módulos</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+      <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 8px">
+        
+          <button type="button" data-action="mod:01" style="display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #2f6b4f; background: #2f6b4f; color: #fff; font: inherit; cursor: pointer">
+            <span style="font-weight: 700; font-size: 18px; min-width: 28px">01</span>
+            <span style="flex: 1; font-weight: 600">[Tema do módulo]</span>
+            <span style="font-size: 13px; opacity: .8">[N] aulas</span>
+          </button>
+        
+          <button type="button" data-action="mod:02" style="display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #dcdcd7; background: #fff; color: #1a1a1a; font: inherit; cursor: pointer">
+            <span style="font-weight: 700; font-size: 18px; min-width: 28px">02</span>
+            <span style="flex: 1; font-weight: 600">[Tema do módulo]</span>
+            <span style="font-size: 13px; opacity: .8">[N] aulas</span>
+          </button>
+        
+          <button type="button" data-action="mod:03" style="display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #dcdcd7; background: #fff; color: #1a1a1a; font: inherit; cursor: pointer">
+            <span style="font-weight: 700; font-size: 18px; min-width: 28px">03</span>
+            <span style="flex: 1; font-weight: 600">[Tema do módulo]</span>
+            <span style="font-size: 13px; opacity: .8">[N] aulas</span>
+          </button>
+        
+          <button type="button" data-action="mod:04" style="display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #dcdcd7; background: #fff; color: #1a1a1a; font: inherit; cursor: pointer">
+            <span style="font-weight: 700; font-size: 18px; min-width: 28px">04</span>
+            <span style="flex: 1; font-weight: 600">[Tema do módulo]</span>
+            <span style="font-size: 13px; opacity: .8">[N] aulas</span>
+          </button>
+        
+          <button type="button" data-action="mod:05" style="display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #dcdcd7; background: #fff; color: #1a1a1a; font: inherit; cursor: pointer">
+            <span style="font-weight: 700; font-size: 18px; min-width: 28px">05</span>
+            <span style="flex: 1; font-weight: 600">[Tema do módulo]</span>
+            <span style="font-size: 13px; opacity: .8">[N] aulas</span>
+          </button>
+        
+          <button type="button" data-action="mod:06" style="display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #dcdcd7; background: #fff; color: #1a1a1a; font: inherit; cursor: pointer">
+            <span style="font-weight: 700; font-size: 18px; min-width: 28px">06</span>
+            <span style="flex: 1; font-weight: 600">[Tema do módulo]</span>
+            <span style="font-size: 13px; opacity: .8">[N] aulas</span>
+          </button>
+        
+      </div>
+      <div style="flex: 2 1 480px; border: 1px solid #dcdcd7; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+        <span class="eyebrow" style="color: #2f6b4f">Módulo <span data-cur>01</span></span>
+        <h3 style="margin: 0; font-size: 26px">[Tema do módulo]</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #45453f">[Breve descrição do tema: o que o médico aprende neste módulo, em que casos a técnica se aplica e o que muda no resultado.]</p>
+        <span style="align-self: flex-start; font-size: 13px; font-weight: 600; border: 1px solid #2f6b4f; color: #2f6b4f; border-radius: 999px; padding: 4px 12px">[N] aulas</span>
+        <div class="ph" style="height: 200px">Prévia do módulo (trecho de aula)</div>
+        <ol style="margin: 0; padding-left: 20px; line-height: 2; color: #45453f">
+          <li>[Título da aula]</li>
+          <li>[Título da aula]</li>
+          <li>[Título da aula]</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; display: flex; flex-direction: column; gap: 24px">
+    <h2 style="margin: 0; font-size: 28px">Corpo docente</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px">
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Técnica que ensina]</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Técnica que ensina]</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Técnica que ensina]</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div class="ph" style="height: 200px">Foto</div>
+          <strong>[Nome do professor]</strong>
+          <span style="color: #45453f; font-size: 14px">[Técnica que ensina]</span>
+        </div>
+      
+    </div>
+  </section>
+
+  <section id="preco" class="wrap" style="padding-top: 64px">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; border: 2px solid #2f6b4f; border-radius: 12px; padding: 40px">
+      <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
+        <span class="eyebrow" style="color: #2f6b4f">Assinatura anual</span>
+        <div style="font-size: 40px; font-weight: 700">[R$ preço] <span style="font-size: 18px; font-weight: 500; color: #45453f">/ ano</span></div>
+        <span style="color: #45453f">ou [N]x de [R$] · garantia de [N] dias</span>
+        <ul style="margin: 0; padding-left: 20px; line-height: 1.8; color: #45453f">
+          <li>Todos os módulos e as aulas novas do ano</li>
+          <li>Comunidade de discussão de casos</li>
+          <li>Condição especial no programa de Cuenca</li>
+        </ul>
+      </div>
+      <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px">
+        <a class="btn pri" href="https://hotmart.com" target="_blank" rel="noopener" style="min-height: 52px; font-size: 16px">Assinar agora</a>
+        <span style="font-size: 13px; color: #5c5c57; text-align: center">Você será levado ao pagamento seguro na Hotmart</span>
+        <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 6px 10px; text-align: center">A definir: validação do CRM antes ou depois do checkout</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 8px; max-width: 840px">
+    <h2 style="margin: 0 0 8px; font-size: 28px">Perguntas frequentes</h2>
+    <details><summary>Como acesso as aulas depois de assinar?</summary><p style="color: #45453f">[Resposta: acesso pela área de membros da Hotmart, no computador ou no celular.]</p></details>
+    <details><summary>Preciso ser cirurgião plástico ou otorrino?</summary><p style="color: #45453f">[Resposta]</p></details>
+    <details><summary>Por quanto tempo tenho acesso?</summary><p style="color: #45453f">[Resposta]</p></details>
+    <details><summary>Emite certificado?</summary><p style="color: #45453f">[Resposta]</p></details>
+  </section>
+
+  <footer style="background: #1a1a1a; color: #d9d9d3">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding-top: 40px; padding-bottom: 40px; font-size: 14px">
+      <strong style="color: #fff; letter-spacing: .06em; flex: 1 1 280px">RHINOPLASTY MINDS</strong>
+      <span>@rhinoplastyminds</span>
+      <span>Conteúdo destinado a médicos</span>
+    </div>
+  </footer>
+</div>
+</div>
+<div class="page" id="page-agenda" hidden>
+<div>
+  <header style="border-bottom: 1px solid #dcdcd7">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding-top: 16px; padding-bottom: 16px">
+      <a href="#/home" style="font-weight: 700; letter-spacing: .06em; font-size: 15px">RHINOPLASTY MINDS</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; flex: 1 1 auto">
+        <a href="#/curso">Curso</a><a href="#/agenda" style="font-weight: 600; color: #2f6b4f">Agenda</a><a href="#/parceiros">Parceiros</a><a href="#/home">Sobre</a>
+      </nav>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap">
+        <a class="btn sec" href="https://hotmart.com" target="_blank" rel="noopener">Já sou aluno</a>
+        <a class="btn pri" href="#/curso">Assinar o curso</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap" style="padding-top: 56px; display: flex; flex-direction: column; gap: 12px">
+    <h1 style="margin: 0; font-size: 40px">Agenda de congressos</h1>
+    <p style="margin: 0; font-size: 18px; color: #45453f; max-width: 720px">Os principais eventos de rinoplastia no mundo, com os prazos de envio de trabalhos.</p>
+  </section>
+
+  <section class="wrap" style="padding-top: 40px; display: flex; flex-direction: column; gap: 16px">
+    <span class="eyebrow" style="color: #2f6b4f">Programas Rhinoplasty Minds</span>
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch; border: 2px solid #2f6b4f; border-radius: 12px; padding: 24px; background: #eef4f0">
+      <div class="ph" style="flex: 1 1 320px; min-height: 220px">Foto de Cuenca ou do professor</div>
+      <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+        <h2 style="margin: 0; font-size: 30px">RM Tour · Cuenca, Equador</h2>
+        <span style="font-weight: 600">Abril ou maio de 2027 · [datas a confirmar] · 10 a 15 vagas</span>
+        <p style="margin: 0; line-height: 1.5; color: #45453f">Uma turma fechada no curso do professor equatoriano: encontro com o professor, discussão dos casos da turma, visita ao serviço dele e certificado.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap">
+          <a class="btn pri" href="#/cuenca">Ver o programa</a>
+          <a class="btn sec" href="#/cuenca/interesse">Entrar na lista de interesse</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 48px; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between">
+      <div style="display: flex; flex-direction: column; gap: 12px">
+        <h2 style="margin: 0; font-size: 26px">Congressos e cursos</h2>
+        <div role="group" aria-label="Modo de visualização" style="display: inline-flex; border: 1px solid #b9b9b3; border-radius: 10px; padding: 4px; gap: 4px; align-self: flex-start">
+          <button type="button" data-action="ano" style="min-height: 40px; padding: 0 18px; border-radius: 7px; border: 0; background: #1a1a1a; color: #fff; font: inherit; font-weight: 600; cursor: pointer">Ano</button>
+          <button type="button" data-action="lista" style="min-height: 40px; padding: 0 18px; border-radius: 7px; border: 0; background: transparent; color: #1a1a1a; font: inherit; cursor: pointer">Lista</button>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px">
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #5c5c57">Região<select><option>Todas</option><option>América do Sul</option><option>Europa</option></select></label>
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #5c5c57">Tipo<select><option>Todos</option><option>Congresso</option><option>Hands-on</option><option>Cadaver lab</option></select></label>
+      </div>
+    </div>
+
+    <div data-if="showAno">
+      <div style="display: flex; flex-direction: column; gap: 12px">
+        <span class="eyebrow">2027 · clique num mês para ver os detalhes</span>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+          
+            <button type="button" data-action="mes:Janeiro" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Janeiro</strong><span style="font-size: 12px; color: #5c5c57">1 evento</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Congresso]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Fevereiro" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Fevereiro</strong><span style="font-size: 12px; color: #5c5c57">sem eventos</span></span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Março" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Março</strong><span style="font-size: 12px; color: #5c5c57">2 eventos</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Hands-on]</span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Congresso]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Abril" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Abril</strong><span style="font-size: 12px; color: #5c5c57">1 evento</span></span>
+              
+                <span style="font-size: 13px; font-weight: 600; background: #2f6b4f; color: #fff; border-radius: 6px; padding: 4px 8px">RM Tour · Cuenca [a confirmar]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Maio" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Maio</strong><span style="font-size: 12px; color: #5c5c57">1 evento</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Congresso]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Junho" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Junho</strong><span style="font-size: 12px; color: #5c5c57">1 evento</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Cadaver lab]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Julho" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Julho</strong><span style="font-size: 12px; color: #5c5c57">sem eventos</span></span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Agosto" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Agosto</strong><span style="font-size: 12px; color: #5c5c57">1 evento</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Congresso]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Setembro" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Setembro</strong><span style="font-size: 12px; color: #5c5c57">2 eventos</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Congresso]</span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Hands-on]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Outubro" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Outubro</strong><span style="font-size: 12px; color: #5c5c57">1 evento</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Congresso]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Novembro" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Novembro</strong><span style="font-size: 12px; color: #5c5c57">1 evento</span></span>
+              
+                <span style="font-size: 13px; background: #e7e7e2; border-radius: 6px; padding: 4px 8px">[dd] · [Cadaver lab]</span>
+              
+            </button>
+          
+            <button type="button" data-action="mes:Dezembro" style="text-align: left; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #dcdcd7; border-radius: 12px; padding: 16px; min-height: 150px; display: flex; flex-direction: column; gap: 8px; cursor: pointer">
+              <span style="display: flex; justify-content: space-between; width: 100%; align-items: baseline"><strong style="font-size: 17px">Dezembro</strong><span style="font-size: 12px; color: #5c5c57">sem eventos</span></span>
+              
+            </button>
+          
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: #45453f; padding-top: 4px">
+          <span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #2f6b4f"></span>Programa Rhinoplasty Minds</span>
+          <span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #e7e7e2; border: 1px solid #b9b9b3"></span>Congressos e cursos</span>
+        </div>
+      </div>
+    </div>
+
+    <div data-if="showLista" hidden>
+    <div style="display: flex; flex-direction: column; gap: 12px">
+    <div data-if="temMes" hidden>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; background: #f6f6f3; border-radius: 10px; padding: 12px 16px">
+        <strong>Eventos de <span data-mes></span> 2027</strong>
+        <button type="button" data-action="ano" style="font: inherit; font-weight: 600; color: #2f6b4f; background: none; border: 0; cursor: pointer; min-height: 44px">← Ver o ano todo</button>
+      </div>
+    </div>
+    
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px">
+        <span class="eyebrow">[Mês 1] 2027</span>
+        
+          <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px">
+            <div style="min-width: 72px; text-align: center; border-right: 1px solid #dcdcd7; padding-right: 20px">
+              <div style="font-size: 26px; font-weight: 700">[dd]</div>
+              <div style="font-size: 13px; color: #5c5c57">[a dd]</div>
+            </div>
+            <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px">
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+                <span style="font-size: 12px; border: 1px solid #b9b9b3; border-radius: 999px; padding: 2px 10px">Congresso</span>
+                <div data-if="rm"><span style="font-size: 12px; background: #2f6b4f; color: #fff; border-radius: 999px; padding: 2px 10px">RM estará lá</span></div>
+              </div>
+              <strong style="font-size: 18px">[Nome do evento]</strong>
+              <span style="color: #45453f">[Cidade, país] · <a href="https://example.com" target="_blank" rel="noopener" style="color: #2f6b4f; font-weight: 600">site oficial</a></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
+              <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 4px 8px">Envio de trabalhos: faltam [N] dias</span>
+              <a class="btn sec" href="#" style="min-height: 40px; font-size: 14px">Adicionar ao calendário</a>
+            </div>
+          </div>
+        
+          <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px">
+            <div style="min-width: 72px; text-align: center; border-right: 1px solid #dcdcd7; padding-right: 20px">
+              <div style="font-size: 26px; font-weight: 700">[dd]</div>
+              <div style="font-size: 13px; color: #5c5c57">[a dd]</div>
+            </div>
+            <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px">
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+                <span style="font-size: 12px; border: 1px solid #b9b9b3; border-radius: 999px; padding: 2px 10px">Hands-on</span>
+                <div data-if="rm" hidden><span style="font-size: 12px; background: #2f6b4f; color: #fff; border-radius: 999px; padding: 2px 10px">RM estará lá</span></div>
+              </div>
+              <strong style="font-size: 18px">[Nome do evento]</strong>
+              <span style="color: #45453f">[Cidade, país] · <a href="https://example.com" target="_blank" rel="noopener" style="color: #2f6b4f; font-weight: 600">site oficial</a></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
+              <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 4px 8px">Envio de trabalhos: faltam [N] dias</span>
+              <a class="btn sec" href="#" style="min-height: 40px; font-size: 14px">Adicionar ao calendário</a>
+            </div>
+          </div>
+        
+      </div>
+    
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px">
+        <span class="eyebrow">[Mês 2] 2027</span>
+        
+          <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px">
+            <div style="min-width: 72px; text-align: center; border-right: 1px solid #dcdcd7; padding-right: 20px">
+              <div style="font-size: 26px; font-weight: 700">[dd]</div>
+              <div style="font-size: 13px; color: #5c5c57">[a dd]</div>
+            </div>
+            <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px">
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+                <span style="font-size: 12px; border: 1px solid #b9b9b3; border-radius: 999px; padding: 2px 10px">Cadaver lab</span>
+                <div data-if="rm" hidden><span style="font-size: 12px; background: #2f6b4f; color: #fff; border-radius: 999px; padding: 2px 10px">RM estará lá</span></div>
+              </div>
+              <strong style="font-size: 18px">[Nome do evento]</strong>
+              <span style="color: #45453f">[Cidade, país] · <a href="https://example.com" target="_blank" rel="noopener" style="color: #2f6b4f; font-weight: 600">site oficial</a></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
+              <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 4px 8px">Envio de trabalhos: faltam [N] dias</span>
+              <a class="btn sec" href="#" style="min-height: 40px; font-size: 14px">Adicionar ao calendário</a>
+            </div>
+          </div>
+        
+          <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px">
+            <div style="min-width: 72px; text-align: center; border-right: 1px solid #dcdcd7; padding-right: 20px">
+              <div style="font-size: 26px; font-weight: 700">[dd]</div>
+              <div style="font-size: 13px; color: #5c5c57">[a dd]</div>
+            </div>
+            <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px">
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+                <span style="font-size: 12px; border: 1px solid #b9b9b3; border-radius: 999px; padding: 2px 10px">Congresso</span>
+                <div data-if="rm" hidden><span style="font-size: 12px; background: #2f6b4f; color: #fff; border-radius: 999px; padding: 2px 10px">RM estará lá</span></div>
+              </div>
+              <strong style="font-size: 18px">[Nome do evento]</strong>
+              <span style="color: #45453f">[Cidade, país] · <a href="https://example.com" target="_blank" rel="noopener" style="color: #2f6b4f; font-weight: 600">site oficial</a></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
+              <span style="font-size: 13px; background: #fbefd9; color: #6b4a12; border-radius: 6px; padding: 4px 8px">Envio de trabalhos: faltam [N] dias</span>
+              <a class="btn sec" href="#" style="min-height: 40px; font-size: 14px">Adicionar ao calendário</a>
+            </div>
+          </div>
+        
+      </div>
+    
+    </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 24px; padding-bottom: 64px">
+    <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; background: #f6f6f3; border-radius: 12px; padding: 24px 28px">
+      <span><strong>Organiza um evento de rinoplastia?</strong> <span style="color: #45453f">Envie para a nossa curadoria.</span></span>
+      <span style="font-size: 13px; color: #5c5c57">Formulário para organizadores · Fase 2</span>
+    </div>
+  </section>
+
+  <footer style="background: #1a1a1a; color: #d9d9d3">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding-top: 40px; padding-bottom: 40px; font-size: 14px">
+      <strong style="color: #fff; letter-spacing: .06em; flex: 1 1 280px">RHINOPLASTY MINDS</strong>
+      <span>@rhinoplastyminds</span>
+      <span>Conteúdo destinado a médicos</span>
+    </div>
+  </footer>
+</div>
+</div>
+<div class="page" id="page-cuenca" hidden>
+<div>
+  <header style="border-bottom: 1px solid #dcdcd7">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding-top: 16px; padding-bottom: 16px">
+      <a href="#/home" style="font-weight: 700; letter-spacing: .06em; font-size: 15px">RHINOPLASTY MINDS</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; flex: 1 1 auto">
+        <a href="#/curso">Curso</a><a href="#/agenda" style="font-weight: 600; color: #2f6b4f">Agenda</a><a href="#/parceiros">Parceiros</a><a href="#/home">Sobre</a>
+      </nav>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap">
+        <a class="btn sec" href="https://hotmart.com" target="_blank" rel="noopener">Já sou aluno</a>
+        <a class="btn pri" href="#/curso">Assinar o curso</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap" style="padding-top: 24px">
+    <a href="#/agenda" style="font-size: 14px; color: #5c5c57">← Agenda de congressos</a>
+  </section>
+
+  <section class="wrap" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding-top: 24px; padding-bottom: 48px">
+    <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 18px">
+      <span class="eyebrow" style="color: #2f6b4f">Programa Rhinoplasty Minds</span>
+      <h1 style="margin: 0; font-size: 44px; line-height: 1.1">RM Tour · Cuenca, Equador</h1>
+      <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #45453f">Uma turma de 10 a 15 cirurgiões no curso do professor [nome]. O valor está no acesso ao professor, não na passagem.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 600">
+        <span>Abril ou maio de 2027 · [datas]</span><span>5 dias</span><span>10 a 15 vagas</span>
+      </div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap">
+        <a class="btn pri" href="#interesse">Entrar na lista de interesse</a>
+        <a class="btn sec" href="#programa">Ver o programa</a>
+      </div>
+    </div>
+    <div class="ph" style="flex: 1 1 420px; height: 340px">Foto do professor ou de Cuenca</div>
+  </section>
+
+  <section style="background: #f6f6f3">
+    <div class="wrap" style="padding-top: 56px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 24px">
+      <h2 style="margin: 0; font-size: 28px">O que a turma ganha</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+        <div style="background: #fff; border-radius: 12px; padding: 20px"><strong>Encontro fechado com o professor</strong></div>
+        <div style="background: #fff; border-radius: 12px; padding: 20px"><strong>Visita ao serviço dele</strong> <span style="color: #6b4a12; font-size: 13px">[a negociar]</span></div>
+        <div style="background: #fff; border-radius: 12px; padding: 20px"><strong>Discussão de um caso de cada participante</strong></div>
+        <div style="background: #fff; border-radius: 12px; padding: 20px"><strong>Jantares de abertura e encerramento só da turma</strong></div>
+        <div style="background: #fff; border-radius: 12px; padding: 20px"><strong>Certificado e entrada na comunidade RM</strong></div>
+        <div style="background: #fff; border-radius: 12px; padding: 20px"><strong>Videomaker: a viagem vira aula na plataforma</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programa" class="wrap" style="padding-top: 56px; display: flex; flex-direction: column; gap: 24px">
+    <h2 style="margin: 0; font-size: 28px">Programa dia a dia</h2>
+    <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+      <li style="display: flex; gap: 24px; padding: 16px 0; border-top: 1px solid #dcdcd7"><strong style="min-width: 110px; color: #2f6b4f">Antes</strong><span>Encontro online e envio dos casos</span></li>
+      <li style="display: flex; gap: 24px; padding: 16px 0; border-top: 1px solid #dcdcd7"><strong style="min-width: 110px; color: #2f6b4f">Dia 1</strong><span>Chegada e jantar com o professor</span></li>
+      <li style="display: flex; gap: 24px; padding: 16px 0; border-top: 1px solid #dcdcd7"><strong style="min-width: 110px; color: #2f6b4f">Dias 2 e 3</strong><span>Curso e discussão dos casos da turma</span></li>
+      <li style="display: flex; gap: 24px; padding: 16px 0; border-top: 1px solid #dcdcd7"><strong style="min-width: 110px; color: #2f6b4f">Dia 4</strong><span>Visita ao serviço e experiência local</span></li>
+      <li style="display: flex; gap: 24px; padding: 16px 0; border-top: 1px solid #dcdcd7"><strong style="min-width: 110px; color: #2f6b4f">Dia 5</strong><span>Encerramento, certificado e volta</span></li>
+      <li style="display: flex; gap: 24px; padding: 16px 0; border-top: 1px solid #dcdcd7; border-bottom: 1px solid #dcdcd7"><strong style="min-width: 110px; color: #2f6b4f">Depois</strong><span>Aulas gravadas na plataforma</span></li>
+    </ol>
+  </section>
+
+  <section class="wrap" style="padding-top: 56px; display: flex; flex-direction: column; gap: 24px">
+    <h2 style="margin: 0; font-size: 28px">Quanto custa e quem vende</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+      <div style="border: 2px solid #2f6b4f; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+        <span class="eyebrow" style="color: #2f6b4f">Rhinoplasty Minds</span>
+        <strong style="font-size: 22px">Taxa do programa: [R$ a definir]</strong>
+        <span style="color: #45453f; line-height: 1.5">Curadoria, acesso ao professor, discussão de casos, jantares, videomaker e certificado.</span>
+        <span style="font-weight: 600">Assinante do curso: [condição especial]</span>
+      </div>
+      <div style="border: 1px solid #dcdcd7; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+        <span class="eyebrow">Agência parceira · [nome]</span>
+        <strong style="font-size: 22px">Viagem: [valor da agência]</strong>
+        <span style="color: #45453f; line-height: 1.5">Aéreo, hotel, traslados e seguro, vendidos pela agência (cadastrada no Cadastur).</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="interesse" class="wrap" style="padding-top: 56px; padding-bottom: 64px">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; background: #eef4f0; border-radius: 12px; padding: 32px">
+      <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-size: 28px">Lista de interesse</h2>
+        <p style="margin: 0; line-height: 1.5; color: #45453f">A vaga é garantida com um sinal de [R$], devolvido se o programa não acontecer. [Regra do sinal a definir]</p>
+        <span style="font-weight: 600">[N] de 15 vagas preenchidas</span>
+      </div>
+      <form style="flex: 1 1 460px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+        <label class="fld">Nome completo<input type="text"></label>
+        <label class="fld">CRM e UF<input type="text"></label>
+        <label class="fld">Especialidade<select><option>Cirurgia plástica</option><option>Otorrinolaringologia</option></select></label>
+        <label class="fld">Já é assinante do curso?<select><option>Sim</option><option>Não</option></select></label>
+        <label class="fld">E-mail<input type="email"></label>
+        <label class="fld">WhatsApp<input type="tel"></label>
+        <button type="button" class="btn pri" style="border: 0; cursor: pointer; grid-column: 1 / -1">Quero minha vaga</button>
+      </form>
+    </div>
+  </section>
+
+  <footer style="background: #1a1a1a; color: #d9d9d3">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding-top: 40px; padding-bottom: 40px; font-size: 14px">
+      <strong style="color: #fff; letter-spacing: .06em; flex: 1 1 280px">RHINOPLASTY MINDS</strong>
+      <span>@rhinoplastyminds</span>
+      <span>Conteúdo destinado a médicos</span>
+    </div>
+  </footer>
+</div>
+</div>
+<div class="page" id="page-parceiros" hidden>
+<div>
+  <header style="border-bottom: 1px solid #dcdcd7">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding-top: 16px; padding-bottom: 16px">
+      <a href="#/home" style="font-weight: 700; letter-spacing: .06em; font-size: 15px">RHINOPLASTY MINDS</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; flex: 1 1 auto">
+        <a href="#/curso">Curso</a><a href="#/agenda">Agenda</a><a href="#/parceiros" style="font-weight: 600; color: #2f6b4f">Parceiros</a><a href="#/home">Sobre</a>
+      </nav>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap">
+        <a class="btn sec" href="https://hotmart.com" target="_blank" rel="noopener">Já sou aluno</a>
+        <a class="btn pri" href="#/curso">Assinar o curso</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap" style="padding-top: 48px; display: flex; flex-direction: column; gap: 12px">
+    <h1 style="margin: 0; font-size: 40px">Parceiros</h1>
+    <p style="margin: 0; font-size: 18px; color: #45453f">Produtos, serviços e formações para rinoplastia, com condições para a comunidade RM.</p>
+  </section>
+
+  <section class="wrap" style="padding-top: 32px">
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; background: #1a1a1a; color: #fff; border-radius: 16px; padding: 40px">
+      <div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 16px">
+        <span class="eyebrow" style="color: #a9d3b8">Parceiro em destaque</span>
+        <div style="display: flex; gap: 16px; align-items: center">
+          <div class="ph" style="width: 72px; height: 72px; flex: none; background: #2b2b28; color: #c9c9c2; border-color: #55554f">Logo</div>
+          <strong style="font-size: 28px">[Nome do parceiro]</strong>
+        </div>
+        <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #d9d9d3">[Produto ou serviço em destaque e por que ele importa para quem faz rinoplastia.]</p>
+        <span style="align-self: flex-start; font-size: 15px; border: 1px dashed #a9d3b8; color: #fff; border-radius: 8px; padding: 8px 14px"><strong>Cupom RM:</strong> [CÓDIGO] · [condição exclusiva]</span>
+        <a class="btn pri" href="https://example.com" target="_blank" rel="noopener" style="align-self: flex-start">Ver oferta</a>
+      </div>
+      <div class="ph" style="flex: 1 1 400px; height: 320px; background: #2b2b28; color: #c9c9c2; border-color: #55554f">Imagem ou vídeo do produto</div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0; font-size: 28px">Produtos e serviços</h2>
+      <span style="color: #45453f">Instrumental, equipamentos, imagem e o que mais apoia a cirurgia.</span>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
+      
+        <div style="border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; gap: 16px; align-items: center">
+            <div class="ph" style="width: 64px; height: 64px; flex: none">Logo</div>
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <strong style="font-size: 17px">[Nome do parceiro]</strong>
+              <span style="font-size: 13px; color: #5c5c57">[Categoria]</span>
+            </div>
+          </div>
+          <span style="color: #45453f; line-height: 1.5">[Produto ou serviço em uma frase]</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; border-top: 1px dashed #b9b9b3; padding-top: 12px">
+            <span style="font-size: 14px"><strong>Cupom RM:</strong> [CÓDIGO]</span>
+            <a href="https://example.com" target="_blank" rel="noopener" style="font-weight: 600; color: #2f6b4f">Ver oferta →</a>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; gap: 16px; align-items: center">
+            <div class="ph" style="width: 64px; height: 64px; flex: none">Logo</div>
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <strong style="font-size: 17px">[Nome do parceiro]</strong>
+              <span style="font-size: 13px; color: #5c5c57">[Categoria]</span>
+            </div>
+          </div>
+          <span style="color: #45453f; line-height: 1.5">[Produto ou serviço em uma frase]</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; border-top: 1px dashed #b9b9b3; padding-top: 12px">
+            <span style="font-size: 14px"><strong>Cupom RM:</strong> [CÓDIGO]</span>
+            <a href="https://example.com" target="_blank" rel="noopener" style="font-weight: 600; color: #2f6b4f">Ver oferta →</a>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid #dcdcd7; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; gap: 16px; align-items: center">
+            <div class="ph" style="width: 64px; height: 64px; flex: none">Logo</div>
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <strong style="font-size: 17px">[Nome do parceiro]</strong>
+              <span style="font-size: 13px; color: #5c5c57">[Categoria]</span>
+            </div>
+          </div>
+          <span style="color: #45453f; line-height: 1.5">[Produto ou serviço em uma frase]</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; border-top: 1px dashed #b9b9b3; padding-top: 12px">
+            <span style="font-size: 14px"><strong>Cupom RM:</strong> [CÓDIGO]</span>
+            <a href="https://example.com" target="_blank" rel="noopener" style="font-weight: 600; color: #2f6b4f">Ver oferta →</a>
+          </div>
+        </div>
+      
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0; font-size: 28px">Cursos, fellowships e imersões</h2>
+      <span style="color: #45453f">Formações de parceiros para ir além do curso online.</span>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
+      
+        <div style="border: 1px solid #dcdcd7; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+          <div class="ph" style="height: 160px; border-radius: 0; border-width: 0 0 1px 0">Foto do curso ou da instituição</div>
+          <div style="padding: 20px; display: flex; flex-direction: column; gap: 10px">
+            <span style="align-self: flex-start; font-size: 12px; font-weight: 600; background: #eef4f0; color: #2f6b4f; border-radius: 999px; padding: 3px 10px">Fellowship</span>
+            <strong style="font-size: 18px">[Nome do curso]</strong>
+            <span style="color: #45453f">[Instituição] · [cidade, país]</span>
+            <span style="font-size: 14px; color: #45453f">[Duração] · [próxima turma]</span>
+            <a href="https://example.com" target="_blank" rel="noopener" style="font-weight: 600; color: #2f6b4f">Saiba mais →</a>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid #dcdcd7; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+          <div class="ph" style="height: 160px; border-radius: 0; border-width: 0 0 1px 0">Foto do curso ou da instituição</div>
+          <div style="padding: 20px; display: flex; flex-direction: column; gap: 10px">
+            <span style="align-self: flex-start; font-size: 12px; font-weight: 600; background: #eef4f0; color: #2f6b4f; border-radius: 999px; padding: 3px 10px">Imersão</span>
+            <strong style="font-size: 18px">[Nome do curso]</strong>
+            <span style="color: #45453f">[Instituição] · [cidade, país]</span>
+            <span style="font-size: 14px; color: #45453f">[Duração] · [próxima turma]</span>
+            <a href="https://example.com" target="_blank" rel="noopener" style="font-weight: 600; color: #2f6b4f">Saiba mais →</a>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid #dcdcd7; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+          <div class="ph" style="height: 160px; border-radius: 0; border-width: 0 0 1px 0">Foto do curso ou da instituição</div>
+          <div style="padding: 20px; display: flex; flex-direction: column; gap: 10px">
+            <span style="align-self: flex-start; font-size: 12px; font-weight: 600; background: #eef4f0; color: #2f6b4f; border-radius: 999px; padding: 3px 10px">Hands-on</span>
+            <strong style="font-size: 18px">[Nome do curso]</strong>
+            <span style="color: #45453f">[Instituição] · [cidade, país]</span>
+            <span style="font-size: 14px; color: #45453f">[Duração] · [próxima turma]</span>
+            <a href="https://example.com" target="_blank" rel="noopener" style="font-weight: 600; color: #2f6b4f">Saiba mais →</a>
+          </div>
+        </div>
+      
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 64px; padding-bottom: 64px">
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; border: 2px solid #2f6b4f; background: #eef4f0; border-radius: 12px; padding: 32px">
+      <div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 8px">
+        <h2 style="margin: 0; font-size: 26px">Seja parceiro do Rhinoplasty Minds</h2>
+        <span style="color: #45453f; line-height: 1.5">Tem um produto, serviço ou curso para quem faz rinoplastia? Fale com a gente.</span>
+      </div>
+      <a class="btn pri" href="#">Quero ser parceiro</a>
+    </div>
+  </section>
+
+  <footer style="background: #1a1a1a; color: #d9d9d3">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding-top: 40px; padding-bottom: 40px; font-size: 14px">
+      <strong style="color: #fff; letter-spacing: .06em; flex: 1 1 280px">RHINOPLASTY MINDS</strong>
+      <span>@rhinoplastyminds</span>
+      <span>Conteúdo destinado a médicos</span>
+    </div>
+  </footer>
+</div>
+</div>
+<script>
+(function () {
+  var ON_MOD = "display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #2f6b4f; background: #2f6b4f; color: #fff; font: inherit; cursor: pointer", OFF_MOD = "display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 0 16px; border-radius: 10px; border: 1px solid #dcdcd7; background: #fff; color: #1a1a1a; font: inherit; cursor: pointer", ON_V = "min-height: 40px; padding: 0 18px; border-radius: 7px; border: 0; background: #1a1a1a; color: #fff; font: inherit; font-weight: 600; cursor: pointer", OFF_V = "min-height: 40px; padding: 0 18px; border-radius: 7px; border: 0; background: transparent; color: #1a1a1a; font: inherit; cursor: pointer";
+  var current = null;
+
+  function show(route, anchor) {
+    var page = document.getElementById('page-' + route) || document.getElementById('page-home');
+    if (current !== page) {
+      document.querySelectorAll('.page').forEach(function (p) { p.hidden = p !== page; });
+      current = page;
+      var t = page.querySelector('h1');
+      document.title = (t && route !== 'home' ? t.textContent.split(':')[0] + ' — ' : '') + 'Rhinoplasty Minds';
+    }
+    var target = anchor && page.querySelector('#' + CSS.escape(anchor));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+    else window.scrollTo(0, 0);
+  }
+
+  function route() {
+    var parts = (location.hash || '#/home').replace(/^#\/?/, '').split('/');
+    show(parts[0] || 'home', parts[1]);
+  }
+
+  function setIf(scope, name, on) {
+    scope.querySelectorAll('[data-if="' + name + '"]').forEach(function (el) { el.hidden = !on; });
+  }
+
+  function agendaView(page, view, mes) {
+    setIf(page, 'showAno', view === 'ano');
+    setIf(page, 'showLista', view === 'lista');
+    setIf(page, 'temMes', view === 'lista' && !!mes);
+    page.querySelectorAll('[data-mes]').forEach(function (el) { el.textContent = mes || ''; });
+    page.querySelectorAll('[data-action="ano"]').forEach(function (b) { if (b.closest('[role=group]')) b.style.cssText = view === 'ano' ? ON_V : OFF_V; });
+    page.querySelectorAll('[data-action="lista"]').forEach(function (b) { b.style.cssText = view === 'lista' ? ON_V : OFF_V; });
+  }
+
+  document.addEventListener('click', function (e) {
+    var act = e.target.closest('[data-action]');
+    if (act) {
+      var a = act.getAttribute('data-action'), page = act.closest('.page');
+      if (a.indexOf('mod:') === 0) {
+        page.querySelectorAll('[data-action^="mod:"]').forEach(function (b) { b.style.cssText = b === act ? ON_MOD : OFF_MOD; });
+        page.querySelectorAll('[data-cur]').forEach(function (el) { el.textContent = a.slice(4); });
+      } else if (a === 'ano') agendaView(page, 'ano');
+      else if (a === 'lista') agendaView(page, 'lista');
+      else if (a.indexOf('mes:') === 0) { agendaView(page, 'lista', a.slice(4)); act.closest('section').scrollIntoView({ behavior: 'smooth' }); }
+      return;
+    }
+    var link = e.target.closest('a[href^="#"]');
+    if (link && link.getAttribute('href').indexOf('#/') !== 0) {
+      e.preventDefault();
+      var id = link.getAttribute('href').slice(1);
+      var el = id && current && current.querySelector('#' + CSS.escape(id));
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>
